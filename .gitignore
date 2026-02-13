@@ -1,13 +1,17 @@
 __pycache__/
 *.py[cod]
 *$py.class
+# Environment
 .venv/
 env/
 venv/
 ENV/
 .env
+node_modules/
 
-# Prism specific
+# Prism Results
+result_*.txt
+test_result.txt
 logs/
 reports/
 .pytest_cache/
