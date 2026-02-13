@@ -1,0 +1,22 @@
+# Prism Core Configuration
+
+# AI Neural Brain Settings
+brain:
+  default_model: "sonar-reasoning-pro"
+  simulation_delay: 1.0
+  actual_api_delay: 1.5
+
+# Lens Weights (Synthesis Weights)
+lenses:
+  analysis: 1.2
+  logic: 1.0
+  philosophy: 0.8
+  mathematics: 1.1
+  language: 0.9
+  evolution: 0.7
+
+# Logging Settings
+logging:
+  level: "INFO"
+  save_to_file: true
+  log_file: "logs/prism.log"
